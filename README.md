@@ -105,7 +105,7 @@ for easy demonstration and sharing.
 
 ## Author
 
-Name: Your Name  
+Name: Warisha Zia
 Course: Artificial Intelligence  
 Project Type: Knowledge-Based Agent (Wumpus World)
 
