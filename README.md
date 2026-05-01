@@ -110,7 +110,3 @@ Course: Artificial Intelligence
 Project Type: Knowledge-Based Agent (Wumpus World)
 
 ---
-
-## License
-
-This project is intended for **educational and academic use only**.
