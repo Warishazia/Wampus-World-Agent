@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic Wumpus Logic Agent</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="app-header">
+    <h1>Dynamic Wumpus Logic Agent</h1>
+    <p class="subtitle">
+      Knowledge-Based AI Agent using Propositional Logic & Resolution
+    </p>
+  </header>
+
+  <!-- CONTROL PANEL -->
+  <section class="panel">
+    <div class="control-box">
+      <label>Rows</label>
+      <input type="number" id="rows" value="4" min="2">
+
+      <label>Columns</label>
+      <input type="number" id="cols" value="4" min="2">
+
+      <button onclick="createWorld()">Create World</button>
+      <button class="secondary" onclick="nextMove()">Next Step</button>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="content">
+
+    <!-- GRID -->
+    <div class="grid-box">
+      <table id="grid"></table>
+    </div>
+
+    <!-- INFO PANEL -->
+    <div class="info-box">
+      <h3>Agent Percepts</h3>
+      <p id="percept">Breeze: – | Stench: –</p>
+
+      <h3>Legend</h3>
+      <ul class="legend">
+        <li><span class="box agent"></span> Agent</li>
+        <li><span class="box safe"></span> Safe Cell</li>
+        <li><span class="box danger"></span> Danger (Pit / Wumpus)</li>
+        <li><span class="box unknown"></span> Unknown</li>
+      </ul>
+
+      <h3>Inference Loop</h3>
+      <p class="loop">
+        Percept → Update KB → Resolution → Decide → Move
+      </p>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Artificial Intelligence – Knowledge Based Agent Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
